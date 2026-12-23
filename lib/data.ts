@@ -13,6 +13,7 @@ export const profile = {
   phone: '+62 821-1995-0115',
   phoneLink: '6282119950115',
   instagram: 'aaliyahcllulaa',
+  pdfFile: '/Portofolio_Aaliyah_Callula_Ramdani',
   cv: '/CV_Aaliyah_Callula_Ramdani.pdf',
   city: 'Bandung',
   // Foto profil klien (potongan latar) di /public/galeri/profile.png.
