@@ -218,6 +218,12 @@ a.pil.krem:hover { transform: translateY(-2px); }
 
 
 /* ---------- responsif ---------- */
+@media (min-width: 901px) and (max-width: 1180px) {
+  .menu { padding-left: 14px; }
+  .menu-tautan a { padding: 7px 8px; font-size: 12px; }
+  .menu-alat { gap: 3px; }
+  .menu-alat button { padding: 8px 9px; font-size: 11.5px; }
+}
 @media (max-width: 900px) {
   .menu { padding-left: 12px; justify-content: space-between; }
   .menu-nama { display: block; }

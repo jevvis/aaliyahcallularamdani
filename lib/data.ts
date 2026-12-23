@@ -13,6 +13,7 @@ export const profile = {
   phone: '+62 821-1995-0115',
   phoneLink: '6282119950115',
   instagram: 'aaliyahcllulaa',
+  cv: '/CV_Aaliyah_Callula_Ramdani.pdf',
   city: 'Bandung',
   // Foto profil klien (potongan latar) di /public/galeri/profile.png.
   potret: 'profile.png' as string | null,
@@ -47,6 +48,7 @@ export const ui = {
   thanks: l('TERIMA KASIH', 'THANK YOU'),
   thanksNote: l('Terima kasih sudah meluangkan waktu melihat portofolio ini.', 'Thank you for taking the time to view this portfolio.'),
   pdf: l('Unduh PDF', 'Download PDF'),
+  cv: l('Unduh CV', 'Download CV'),
   gpa: l('IPK', 'GPA'),
   roleIcon: l('Ikon instansi', 'Organization icon'),
 }
