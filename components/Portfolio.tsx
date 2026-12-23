@@ -241,19 +241,23 @@ export default function Portfolio() {
 
       {/* 4. PENGALAMAN */}
       <section id="pengalaman" className="slide">
-        <Judul pil={<><span className="pil taupe">{d.profile.name}</span><span className="pil krem">{t(d.ui.start)} <Panah /></span></>}>{t(d.ui.expTitle)}</Judul>
-        <div className="isi">
-          {d.experience.map((it, i) => <Kartu key={it.org} it={it} t={t} label={t(d.ui.expLabel)} balik={i % 2 === 1} />)}
-        </div>
+        {d.experience.map((it, i) => (
+          <div key={it.org} className="halaman">
+            {i === 0 && <Judul pil={<><span className="pil taupe">{d.profile.name}</span><span className="pil krem">{t(d.ui.start)} <Panah /></span></>}>{t(d.ui.expTitle)}</Judul>}
+            <div className="isi"><Kartu it={it} t={t} label={t(d.ui.expLabel)} balik={i % 2 === 1} /></div>
+          </div>
+        ))}
       </section>
 
       {/* 5. ORGANISASI */}
       <section id="organisasi" className="slide">
         <Kepingan className="p4" />
-        <Judul pil={<><span className="pil taupe">{d.profile.name}</span><span className="pil krem">{t(d.ui.start)} <Panah /></span></>}>{t(d.ui.orgTitle)}</Judul>
-        <div className="isi">
-          {d.organization.map((it, i) => <Kartu key={it.org + i} it={it} t={t} label={t(d.ui.orgLabel)} balik={i % 2 === 1} />)}
-        </div>
+        {d.organization.map((it, i) => (
+          <div key={it.org + i} className="halaman">
+            {i === 0 && <Judul pil={<><span className="pil taupe">{d.profile.name}</span><span className="pil krem">{t(d.ui.start)} <Panah /></span></>}>{t(d.ui.orgTitle)}</Judul>}
+            <div className="isi"><Kartu it={it} t={t} label={t(d.ui.orgLabel)} balik={i % 2 === 1} /></div>
+          </div>
+        ))}
       </section>
 
       {/* 7. KONTAK + TERIMA KASIH */}
